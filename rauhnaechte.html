@@ -97,12 +97,32 @@ ul.check-list li { margin-bottom: 9px; padding-left: 24px; position: relative; f
 ul.check-list li::before { content: "✦"; position: absolute; left: 0; color: var(--gold); }
 .legal-box { font-size: 12.5px; color: var(--muted); background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 20px; margin-top: 22px; }
 footer { padding: 44px 0 60px; font-size: 13px; color: var(--muted); }
+#startpaket-optin { padding: 36px 0; }
+#startpaket-optin h2 { font-size: clamp(1.45rem, 4vw, 1.9rem); margin-bottom: 10px; }
+#startpaket-optin .optin-sub { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
+#rauh-nl-form { display: flex; flex-wrap: wrap; gap: 10px; }
+#rauh-nl-form input[type="email"] {
+  flex: 1 1 220px; min-height: 48px; padding: 12px 14px; border-radius: 10px;
+  border: 1px solid rgba(233,196,106,0.42); font: inherit; color: #1a1426; background: #fbf8ff;
+}
+#rauh-nl-form button[type="submit"] {
+  flex: 0 0 auto; min-height: 48px; padding: 12px 18px; border: 0; border-radius: 10px; cursor: pointer;
+  font-family: 'Montserrat', sans-serif; font-size: 13.5px; font-weight: 700; color: #0B081E;
+  background: linear-gradient(135deg, #F4D58D 0%, #E9C46A 55%, #D4A843 100%);
+}
+#rauh-nl-form button[disabled] { opacity: 0.7; cursor: progress; }
+#startpaket-optin .hint { font-size: 0.82rem; color: var(--muted); margin-top: 12px; }
+#startpaket-optin .hint a { color: var(--gold); }
+#rauh-nl-ok, #rauh-nl-err { display: none; margin-top: 12px; padding: 12px; border-radius: 10px; font-size: 0.95rem; }
+#rauh-nl-ok { background: #eef6ea; color: #215c2e; }
+#rauh-nl-err { background: #fbeaea; color: #7a1f1f; }
 @media (max-width: 800px) {
   .grid-2, .grid-3 { grid-template-columns: 1fr; }
   h1 { font-size: 32px; }
   .top-inner { flex-wrap: wrap; gap: 10px; }
   .roadmap-row { flex-direction: column; align-items: flex-start; border-radius: 16px; }
   .btn { width: 100%; text-align: center; }
+  #rauh-nl-form button[type="submit"] { width: 100%; }
 }
 </style>
 <link rel="stylesheet" href="/assets/css/mimi-mystic-base.css" />
@@ -180,6 +200,22 @@ footer { padding: 44px 0 60px; font-size: 13px; color: var(--muted); }
             <a href="https://www.checkout-ds24.com/product/761342?voucher=WINTERSET&cam=website&utm_campaign=post2sale_2026-11" target="_blank" rel="noopener" class="btn" style="width:100%;">Winterlicht Set, 23,00 € mit Code WINTERSET</a>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="startpaket-optin" aria-labelledby="startpaket-optin-title">
+    <div class="container">
+      <div class="card-gold" style="max-width: 760px; margin: 0 auto;">
+        <h2 id="startpaket-optin-title">Noch unsicher? Hol dir erst das Rauhnächte-Startpaket 2026/27 (6 Seiten PDF, 0 € Geschenk)</h2>
+        <p class="optin-sub">Startkarte (13 Wünsche in 15 Min. + 12-Nächte-Tracker) und 4-seitige Wunsch-Vorbereitung für 2027 direkt ins Postfach.</p>
+        <form id="rauh-nl-form" novalidate>
+          <input id="rauh-nl-email" name="email" type="email" autocomplete="email" required placeholder="Deine E-Mail-Adresse" />
+          <button type="submit" id="rauh-nl-submit">Startpaket (0 €) ins Postfach senden</button>
+        </form>
+        <p class="hint">Mit deiner Anmeldung willigst du ein, dass Mimi Black deine E-Mail-Adresse für Impulse zu den Rauhnächten verwendet. Du kannst dich jederzeit abmelden. Hinweise dazu findest du in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
+        <div id="rauh-nl-ok" role="status">Fast geschafft! Bitte bestätige deine Anmeldung über den Link in der E-Mail, die wir dir gerade geschickt haben. Danach kommt das 6-seitige Startpaket-PDF in dein Postfach.</div>
+        <div id="rauh-nl-err" role="alert"></div>
       </div>
     </div>
   </section>
@@ -334,8 +370,8 @@ footer { padding: 44px 0 60px; font-size: 13px; color: var(--muted); }
   <section class="mb-band-light" id="newsletter" style="padding:36px 0 10px;">
     <div class="container">
       <div class="card" style="text-align:center; max-width:760px; margin:0 auto 28px;">
-        <h2>Deine Wunsch-Vorbereitung für die Rauhnächte</h2>
-        <p style="margin:10px 0 18px;">Als Dankeschön für deine Anmeldung erhältst du ein 4-seitiges Heft, mit dem du in Ruhe herausfindest, was du dir für 2027 wirklich wünschst.</p>
+        <h2>Rauhnächte-Startpaket 2026/27 (6 Seiten PDF, 0 € Geschenk)</h2>
+        <p style="margin:10px 0 18px;">Als 0 € Geschenk erhältst du das Rauhnächte-Startpaket 2026/27 (6 Seiten PDF, 0 € Geschenk): die Startkarte mit dem 13-Wünsche-Ritual und dem 12-Nächte-Tracker, dazu die 4-seitige Wunsch-Vorbereitung für 2027.</p>
         <p><a href="/newsletter/" class="btn">Zur Newsletter-Anmeldung →</a></p>
       </div>
     </div>
@@ -351,11 +387,11 @@ footer { padding: 44px 0 60px; font-size: 13px; color: var(--muted); }
         <div class="legal-box" style="margin-top:0;">
           <b>Impressum (Angaben gemäß § 5 DDG &amp; § 18 Abs. 2 MStV):</b><br/>
           Mimi Black<br/>
-          Herausgeberin: Natalie Schwarze, handelnd unter „Mimi Black“ · c/o Autorenglück #73704, Albert-Einstein-Straße 47, 02977 Hoyerswerda · Deutschland<br/>
+          Herausgeberin: Mimi Black · c/o Autorenglück #73704, Albert-Einstein-Straße 47, 02977 Hoyerswerda · Deutschland<br/>
           E-Mail: mimiblack@agentmail.to<br/></div>
         <div class="legal-box" style="margin-top:0;">
           <b>Datenschutzhinweis (DSGVO):</b><br/>
-          Verantwortlich: Natalie Schwarze, handelnd unter „Mimi Black“, c/o Autorenglück #73704, Albert-Einstein-Straße 47, 02977 Hoyerswerda, E-Mail: mimiblack@agentmail.to. Bestellabwicklung über Digistore24 GmbH (Art. 6 Abs. 1 lit. b DSGVO).
+          Verantwortlich: Mimi Black, c/o Autorenglück #73704, Albert-Einstein-Straße 47, 02977 Hoyerswerda, E-Mail: mimiblack@agentmail.to. Bestellabwicklung über Digistore24 GmbH (Art. 6 Abs. 1 lit. b DSGVO).
         </div>
       </div>
       <p style="text-align:center; margin-top:24px;">© 2026 Mimi Black · Alle Rechte vorbehalten.</p>
@@ -436,6 +472,52 @@ footer { padding: 44px 0 60px; font-size: 13px; color: var(--muted); }
       }
     });
   });
+</script>
+<script>
+  (function () {
+    var form = document.getElementById('rauh-nl-form');
+    var email = document.getElementById('rauh-nl-email');
+    var submit = document.getElementById('rauh-nl-submit');
+    var ok = document.getElementById('rauh-nl-ok');
+    var err = document.getElementById('rauh-nl-err');
+    var endpoint = 'https://assets.mailerlite.com/jsonp/2756734/forms/203310201148802570/subscribe';
+    if (!form || !email || !submit || !ok || !err) return;
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      err.style.display = 'none';
+      ok.style.display = 'none';
+      var value = (email.value || '').trim();
+      if (!value || !email.checkValidity()) {
+        err.textContent = 'Bitte gib eine gültige E-Mail-Adresse ein.';
+        err.style.display = 'block';
+        return;
+      }
+      submit.disabled = true;
+      fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ fields: { email: value } })
+      }).then(function (res) { return res.json().then(function (data) { return { data: data }; }); })
+        .then(function (result) {
+          if (result.data && result.data.success) {
+            email.style.display = 'none';
+            submit.style.display = 'none';
+            ok.style.display = 'block';
+          } else {
+            var msg = 'Die Anmeldung hat nicht geklappt. Bitte versuche es gleich noch einmal.';
+            var fields = result.data && result.data.errors && result.data.errors.fields;
+            if (fields && fields.email && fields.email[0]) msg = fields.email[0];
+            err.textContent = msg;
+            err.style.display = 'block';
+            submit.disabled = false;
+          }
+        }).catch(function () {
+          err.textContent = 'Die Anmeldung hat nicht geklappt. Bitte versuche es gleich noch einmal.';
+          err.style.display = 'block';
+          submit.disabled = false;
+        });
+    });
+  })();
 </script>
 <script src="/js/ds24-tracking.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "59fc6afdaa084ba5b5e2a14014d5b205"}'></script><!-- End Cloudflare Web Analytics -->
