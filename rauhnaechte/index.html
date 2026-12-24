@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://mimiblack.de/rauhnaechte">
+  <title>Die 12 Rauhnächte · Mimi Black</title>
+  <script>
+    // Weiterleitung /rauhnaechte/ -> /rauhnaechte, Query-Parameter wie UTM und cam sowie #Anker bleiben erhalten.
+    (function () {
+      var target = "/rauhnaechte" + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=/rauhnaechte"></noscript>
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #080616; color: #F4F0FF; font-family: Georgia, serif; text-align: center; }
+    a { color: #E9C46A; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <p>Du wirst zu den 12 Rauhnächten weitergeleitet.<br><a id="weiter" href="/rauhnaechte">Weiter zu den 12 Rauhnächten</a></p>
+  <script>
+    (function () {
+      var a = document.getElementById("weiter");
+      if (a) a.href = "/rauhnaechte" + window.location.search + window.location.hash;
+    })();
+  </script>
+</body>
+</html>
