@@ -169,6 +169,14 @@
     .set .set-neu { font-family: var(--mm-serif); font-size: 1.8rem; font-weight: 600; color: var(--mm-gold-100); }
     .set .set-einzeln { color: var(--mm-muted); font-size: 1rem; }
 
+    /* Challenge Teaser */
+    .challenge-teaser { padding: 22px; text-align: center; border-color: rgba(236, 201, 126, 0.6); }
+    .challenge-teaser h2, .challenge-teaser h3 { color: #fff; margin-bottom: 10px; }
+    .challenge-teaser h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); }
+    .challenge-teaser h3 { font-size: clamp(1.6rem, 4vw, 2.1rem); }
+    .challenge-teaser p { color: var(--mm-muted); margin: 0 auto 16px; max-width: 38rem; }
+    .challenge-teaser .offer-kicker { margin-bottom: 8px; }
+
     /* Cosmocode */
     .app { padding: 24px; display: grid; gap: 22px; align-items: center; }
     .app img { width: min(220px, 60%); margin: 0 auto; border-radius: 26px; border: 1px solid var(--mm-line); box-shadow: 0 20px 44px rgba(0, 0, 0, 0.5); }
@@ -285,6 +293,7 @@
       .hero-copy { margin-top: 0; padding: 96px 0 110px; max-width: 560px; }
       section.block { padding: 84px 0; }
       .set { grid-template-columns: 1.1fr 1fr; padding: 32px; }
+      .challenge-teaser { padding: 32px; }
       .app { grid-template-columns: 260px 1fr; padding: 36px; }
       .app img { width: 100%; }
       .newsletter { padding: 40px; }
@@ -340,6 +349,17 @@
           </div>
           <p class="hero-entry">Einstieg: <a href="https://www.checkout-ds24.com/product/761337?cam=website&utm_campaign=post2sale_2026-11">Rauhnacht Starter, 4,90 €</a></p>
         </div>
+      </div>
+    </section>
+
+    <section class="block" id="challenge" aria-labelledby="challenge-teaser-title" style="padding-top:28px; padding-bottom:12px;">
+      <div class="wrap">
+        <article class="challenge-teaser glass reveal">
+          <p class="offer-kicker">12 Rauhnächte Challenge</p>
+          <h2 id="challenge-teaser-title">Nacht für Nacht durch die Rauhnächte</h2>
+          <p>Die Rauhnächte laufen bis 6. Januar. Du kannst in jeder Nacht sofort starten. Die Challenge bringt dir 12 Rituale, 12 Tiefenfragen und Checklisten als PDF für 17 €.</p>
+          <p style="margin-bottom:0;"><a class="btn btn-gold" href="/challenge">Zur 12 Rauhnächte Challenge</a></p>
+        </article>
       </div>
     </section>
 
@@ -421,6 +441,14 @@
             <a class="btn btn-gold btn-block" href="https://www.checkout-ds24.com/product/756314">Buch &amp; Workbook – 24,90 €</a>
           </article>
         </div>
+
+        <article class="challenge-teaser glass reveal" style="margin-top:28px;" aria-labelledby="challenge-werke-title">
+          <p class="offer-kicker">Täglicher Begleiter</p>
+          <h3 id="challenge-werke-title">12 Rauhnächte Challenge</h3>
+          <p>Für jede der zwölf Nächte eine klare Seite mit Ritual, Tiefenfragen und Checkliste. Starte sofort, auch mitten in den Rauhnächten, bis 6. Januar.</p>
+          <p class="offer-price">17 €</p>
+          <p style="margin-bottom:0;"><a class="btn btn-gold" href="/challenge">Challenge ansehen, 17 €</a></p>
+        </article>
 
         <article class="set glass reveal" id="winterlicht-set" style="margin-top:28px;" aria-labelledby="set-title">
           <img src="assets/cover-2026-11/mimiblack-cover-winterlicht-set-1200w.webp" width="1248" height="920" alt="Winterlicht Set: Sperrnächte Workbook und Hexen-Kalender und Astro-Almanach 2027" loading="lazy" />

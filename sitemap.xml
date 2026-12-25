@@ -79,6 +79,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mimiblack.de/challenge</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mimiblack.de/manifestation.html</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
