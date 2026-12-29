@@ -158,6 +158,15 @@
     .work .price { margin-top: auto; line-height: 1; font-family: var(--mm-serif); font-size: 1.7rem; font-weight: 600; color: var(--mm-gold-100); }
     .work-feature { border-color: rgba(236, 201, 126, 0.6); }
     .badge { position: absolute; top: 14px; left: 14px; }
+    .blick-innere { margin-top: 44px; }
+    .blick-title { text-align: center; font-size: clamp(1.6rem, 4vw, 2.1rem); color: #fff; margin-bottom: 8px; }
+    .blick-innere > .intro { text-align: center; margin-left: auto; margin-right: auto; }
+    .preview-group { margin-top: 26px; }
+    .preview-group h4 { font-size: 1.15rem; margin-bottom: 10px; color: var(--mm-gold, #e9c46a); }
+    .preview-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .preview-row a { display: block; }
+    .preview-row img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid rgba(233, 196, 106, 0.35); background: #fff; }
+    @media (max-width: 640px) { .preview-row { gap: 8px; } }
     .note { color: var(--mm-muted); font-size: 0.95rem; margin-top: 22px; }
 
     /* Set */
@@ -345,11 +354,23 @@
           <p class="lead">Draußen knistert der Frost. Drinnen brennt eine Kerze. Vor dir liegt ein leerer Zettel.</p>
           <p class="lead">Ab dem 25. November zählen die Sperrnächte, ab dem 25. Dezember die Rauhnächte. Zeit, aufzuschreiben, was du dir für 2027 wirklich wünschst.</p>
           <div class="actions">
-            <a class="btn btn-gold" href="#naechte">Sperrnächte &amp; Rauhnächte</a>
+            <a class="btn btn-gold" href="#kalender-2027">Kalender &amp; Almanach 2027</a>
+            <a class="btn btn-ghost" href="#naechte">Rauhnächte</a>
             <a class="btn btn-ghost" href="#werke">Werke ansehen</a>
           </div>
           <p class="hero-entry">Einstieg: <a href="https://www.checkout-ds24.com/product/761337?cam=website&utm_campaign=post2sale_2026-11">Rauhnacht Starter, 4,90 €</a></p>
         </div>
+      </div>
+    </section>
+
+    <section class="block" id="januar-hauptangebot" aria-labelledby="januar-hauptangebot-title" style="padding-top:28px; padding-bottom:12px;">
+      <div class="wrap">
+        <article class="challenge-teaser glass reveal" style="border-color: rgba(236, 201, 126, 0.9);">
+          <p class="offer-kicker">Jahresplanung 2027 · Unser Hauptthema im Januar</p>
+          <h2 id="januar-hauptangebot-title">Kalender &amp; Almanach 2027</h2>
+          <p>Nimm deinen 13. Wunsch mit ins neue Jahr: Mondkalender, Astro-Almanach, Krafttier-, Natur- und Katzenkalender begleiten dich durch alle zwölf Monate 2027. Jeder Kalender ist einzeln erhältlich, digital als PDF oder gedruckt.</p>
+          <p style="margin-bottom:0;"><a class="btn btn-gold" href="#kalender-2027">Kalender &amp; Almanach 2027 entdecken</a></p>
+        </article>
       </div>
     </section>
 
@@ -412,16 +433,6 @@
             <a class="btn btn-gold btn-block" href="https://www.checkout-ds24.com/product/761337?cam=website&utm_campaign=post2sale_2026-11">Rauhnacht Starter, 4,90 €</a>
           </article>
           <article class="work glass reveal">
-            <img class="cover" src="assets/cover-2026-11/mimiblack-cover-sperrnaechte-rauhnaechte-13-wuensche-800w.webp" width="800" height="1200" alt="Cover: Rauhnächte, 13-Wünsche-Workbook" loading="lazy" />
-            <div class="meta"><span class="chip">24 Seiten</span></div>
-            <div>
-              <h3>Die 12 Sperrnächte 2026 / 13-Wünsche-Workbook</h3>
-              <p>Der rote Faden durch die 12 Sperrnächte und die 13 Wunschzettel-Streifen.</p>
-            </div>
-            <p class="price">19,90 €</p>
-            <a class="btn btn-gold btn-block" href="https://www.checkout-ds24.com/product/756278?cam=website&utm_campaign=post2sale_2026-11">Workbook, 19,90 €</a>
-          </article>
-          <article class="work glass reveal">
             <img class="cover" src="assets/cover-2026-11/mimiblack-cover-hexen-kalender-astro-almanach-2027-800w.webp" width="800" height="1200" alt="Cover: Der große Hexen-Kalender und Astro-Almanach 2027" loading="lazy" />
             <div class="meta"><span class="chip">14 Seiten DIN A4</span></div>
             <div>
@@ -452,11 +463,11 @@
         </article>
 
         <article class="set glass reveal" id="winterlicht-set" style="margin-top:28px;" aria-labelledby="set-title">
-          <img src="assets/cover-2026-11/mimiblack-cover-winterlicht-set-1200w.webp" width="1248" height="920" alt="Winterlicht Set: Sperrnächte Workbook und Hexen-Kalender und Astro-Almanach 2027" loading="lazy" />
+          <img src="assets/cover-2026-11/mimiblack-cover-hexen-kalender-astro-almanach-2027-800w.webp" width="800" height="1200" alt="Winterlicht Set: Almanach und Jahresplanung 2027 mit dem Hexen-Kalender und Astro-Almanach 2027" loading="lazy" />
           <div>
             <p class="eyebrow">Zusammen</p>
-            <h3 id="set-title">Winterlicht Set</h3>
-            <p>Das Sperrnächte Workbook und der Hexen-Kalender und Astro-Almanach 2027 zusammen. Eins für die Nächte jetzt, eins für das Jahr danach.</p>
+            <h3 id="set-title">Winterlicht Set · Almanach &amp; Jahresplanung 2027</h3>
+            <p>Das Winterlicht Set für deine Jahresplanung 2027: der Hexen-Kalender und Astro-Almanach 2027 mit allen Mondphasen, Jahreskreisfesten und monatlichen Impulsen, dazu ein Workbook für deinen 13. Wunsch.</p>
             <p class="set-preis"><strong class="set-neu">23,00 € mit Code WINTERSET</strong> <span class="set-einzeln">(einzeln 32,80 €)</span></p>
             <a class="btn btn-gold" href="https://www.checkout-ds24.com/product/761342?voucher=WINTERSET&cam=website&utm_campaign=post2sale_2026-11">Winterlicht Set, 23,00 € mit Code WINTERSET</a>
           </div>
@@ -575,6 +586,58 @@
             <p class="price">44,00 €</p>
             <a class="btn btn-gold btn-block" href="https://shop.mimiblack.de/b/8D13B" target="_blank" rel="noopener">5er-Paket – 44,00 €</a>
           </article>
+        </div>
+        <div class="blick-innere reveal" id="blick-ins-innere">
+          <h3 class="blick-title">Blick ins Innere</h3>
+          <p class="intro">So sehen die Seiten im Inneren aus: ein paar Beispielseiten aus dem Hexen-Kalender &amp; Astro-Almanach und den Kalendern und Planern 2027.</p>
+          <div class="preview-group">
+            <h4>Hexen-Kalender &amp; Astro-Almanach 2027</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/hexen-kalender-2027-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/hexen-kalender-2027-seite-1.jpg" width="1200" height="1696" alt="Seite aus dem Hexen-Kalender und Astro-Almanach 2027, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/hexen-kalender-2027-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/hexen-kalender-2027-seite-2.jpg" width="1200" height="1696" alt="Seite aus dem Hexen-Kalender und Astro-Almanach 2027, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/hexen-kalender-2027-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/hexen-kalender-2027-seite-3.jpg" width="1200" height="1696" alt="Seite aus dem Hexen-Kalender und Astro-Almanach 2027, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
+          <div class="preview-group">
+            <h4>Blütenzauber &amp; Naturpoesie 2027</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/bluetenzauber-2027-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/bluetenzauber-2027-seite-1.jpg" width="1200" height="1696" alt="Seite aus dem Fotokalender Blütenzauber und Naturpoesie 2027, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/bluetenzauber-2027-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/bluetenzauber-2027-seite-2.jpg" width="1200" height="1696" alt="Seite aus dem Fotokalender Blütenzauber und Naturpoesie 2027, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/bluetenzauber-2027-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/bluetenzauber-2027-seite-3.jpg" width="1200" height="1696" alt="Seite aus dem Fotokalender Blütenzauber und Naturpoesie 2027, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
+          <div class="preview-group">
+            <h4>Wunderwerk Mikrokosmos 2027</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/mikrokosmos-2027-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/mikrokosmos-2027-seite-1.jpg" width="1200" height="1696" alt="Seite aus dem Kalender Wunderwerk Mikrokosmos 2027, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/mikrokosmos-2027-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/mikrokosmos-2027-seite-2.jpg" width="1200" height="1696" alt="Seite aus dem Kalender Wunderwerk Mikrokosmos 2027, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/mikrokosmos-2027-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/mikrokosmos-2027-seite-3.jpg" width="1200" height="1696" alt="Seite aus dem Kalender Wunderwerk Mikrokosmos 2027, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
+          <div class="preview-group">
+            <h4>Samtpfoten &amp; Seelenblicke 2027</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/samtpfoten-fotokalender-2027-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/samtpfoten-fotokalender-2027-seite-1.jpg" width="1200" height="848" alt="Seite aus dem Katzenkalender Samtpfoten und Seelenblicke 2027, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/samtpfoten-fotokalender-2027-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/samtpfoten-fotokalender-2027-seite-2.jpg" width="1200" height="848" alt="Seite aus dem Katzenkalender Samtpfoten und Seelenblicke 2027, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/samtpfoten-fotokalender-2027-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/samtpfoten-fotokalender-2027-seite-3.jpg" width="1200" height="848" alt="Seite aus dem Katzenkalender Samtpfoten und Seelenblicke 2027, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
+          <div class="preview-group">
+            <h4>Herzenstage &amp; Naturwunder · Geburtstagskalender</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/geburtstagskalender-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/geburtstagskalender-seite-1.jpg" width="1200" height="1696" alt="Seite aus dem immerwährenden Geburtstagskalender Herzenstage und Naturwunder, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/geburtstagskalender-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/geburtstagskalender-seite-2.jpg" width="1200" height="1696" alt="Seite aus dem immerwährenden Geburtstagskalender Herzenstage und Naturwunder, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/geburtstagskalender-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/geburtstagskalender-seite-3.jpg" width="1200" height="1696" alt="Seite aus dem immerwährenden Geburtstagskalender Herzenstage und Naturwunder, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
+          <div class="preview-group">
+            <h4>Digitalplaner 2027 · Natur &amp; Achtsamkeit</h4>
+            <div class="preview-row">
+              <a href="assets/preview-2027/digitalplaner-2027-seite-1.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/digitalplaner-2027-seite-1.jpg" width="1200" height="1696" alt="Seite aus dem Digitalplaner 2027 Natur und Achtsamkeit, Beispiel 1" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/digitalplaner-2027-seite-2.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/digitalplaner-2027-seite-2.jpg" width="1200" height="1696" alt="Seite aus dem Digitalplaner 2027 Natur und Achtsamkeit, Beispiel 2" loading="lazy" decoding="async" /></a>
+              <a href="assets/preview-2027/digitalplaner-2027-seite-3.jpg" target="_blank" rel="noopener"><img src="assets/preview-2027/digitalplaner-2027-seite-3.jpg" width="1200" height="1696" alt="Seite aus dem Digitalplaner 2027 Natur und Achtsamkeit, Beispiel 3" loading="lazy" decoding="async" /></a>
+            </div>
+          </div>
         </div>
         <p class="note reveal">Gedruckte A4-Wandkalender auf 250 g/m² Seidenmatt-Papier findest du auch im <a href="https://mimiblackastro.etsy.com" target="_blank" rel="noopener noreferrer">Etsy-Shop MimiBlackAstro</a> · <a href="/alle-produkte.html">Alle Produkte im Überblick</a></p>
       </div>
